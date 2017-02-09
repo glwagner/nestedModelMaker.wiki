@@ -1,0 +1,11 @@
+- [X] Define horizontal grid of child domain by specifying indices of parent domain.
+- [ ] Define vertical grid of child domain.
+- [ ] Extract bathymetry for child domain from global file.
+- [ ] Make adjustments to the bathymetry (e.g. fill in lakes, cut off marginal seas).
+- [X] Extract parent boundary fields from ASTE.
+- [ ] Interpolate boundary fields to child boundary.
+- [ ] Extract tides at child boundary from TPXO.
+- [ ] Write boundary data (T, S, U, V, tidal amplitudes and phases) to files.
+- [ ] Extract and interpolate initial conditions.
+- [ ] Write initial conditions to files.
+- [ ] Generate data file info (`data`, `data.obcs`, `data.exch2`).
