@@ -4,8 +4,9 @@
 - [ ] Make adjustments to the bathymetry (e.g. fill in lakes, cut off marginal seas).
 - [X] Extract parent boundary fields from ASTE.
 - [ ] Interpolate boundary fields to child boundary.
-- [ ] Extract tides at child boundary from TPXO.
+- [ ] Extract tidal velocities (normal and tangential) at the child boundary from TPXO using TMD.
 - [ ] Write boundary data (T, S, U, V, tidal amplitudes and phases) to files.
 - [ ] Extract and interpolate initial conditions.
 - [ ] Write initial conditions to files.
+- [ ] Generate surface pressure loading to represent tidal forcing, add to JRA pressure fields.
 - [ ] Generate data file info (`data`, `data.obcs`, `data.exch2`).
