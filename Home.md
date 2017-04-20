@@ -1,14 +1,5 @@
 Welcome to the nestedModelMaker wiki! We're mostly using this as a todo list right now.
 
-# Todo
-* Unify methods of open boundary condition interpolation and initial condition interpolation.
-* Decide on a sensible standard format for storing the parent model data and grids.
-* Automate saving of input "data" files; in particular data.exch2
-* Rewrite (much of) the code to handle manipulations on face 3.
-* Write a small routine that allows the user to specify the child grid by defining a lat-lon box, rather than requiring the user to specify indices in the parent model.
-* Write some routines that evaluate numerics-critical diagnostics of the open boundary conditions and initial condition (for example: heat, salt, and mass fluxes, horizontal divergences, vertical buoyancy gradients, initial CFL and diffusion conditions, ageostrophic velocities...)
-* Write routines that evaluate diagnostics of the bathymetry, like maximum slope, minimum depth, the fractional area of shallow regions, etc.
-
 # Questions
 * For the MITgcm OBCS package, are tracers specified at the first or second wet point?
 * From MITgcm's [online documentation][]:
