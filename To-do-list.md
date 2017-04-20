@@ -1,12 +1,19 @@
 - [X] Define horizontal grid of child domain by specifying indices of parent domain.
-- [ ] Define vertical grid of child domain.
-- [ ] Extract bathymetry for child domain from global file.
-- [ ] Make adjustments to the bathymetry (e.g. fill in lakes, cut off marginal seas).
+- [X] Define vertical grid of child domain.
+- [X] Extract bathymetry for child domain from global file.
+- [X] Make adjustments to the bathymetry (e.g. fill in lakes, cut off marginal seas).
 - [X] Extract parent boundary fields from ASTE.
-- [ ] Interpolate boundary fields to child boundary.
-- [ ] Extract tidal velocities (normal and tangential) at the child boundary from TPXO using TMD.
-- [ ] Write boundary data (T, S, U, V, tidal amplitudes and phases) to files.
-- [ ] Extract and interpolate initial conditions.
-- [ ] Write initial conditions to files.
-- [ ] Generate surface pressure loading to represent tidal forcing, add to JRA pressure fields.
-- [ ] Generate data file info (`data`, `data.obcs`, `data.exch2`).
+- [X] Interpolate boundary fields to child boundary.
+- [X] Extract tidal velocities (normal and tangential) at the child boundary from TPXO using TMD.
+- [X] Write boundary data (T, S, U, V, tidal amplitudes and phases) to files.
+- [X] Extract and interpolate initial conditions.
+- [X] Write initial conditions to files.
+- [X] Generate surface pressure loading to represent tidal forcing, add to JRA pressure fields.
+- [X] Generate data file info (`data`, `data.obcs`, `data.exch2`).
+- [ ] Unify methods of open boundary condition interpolation and initial condition interpolation.
+- [ ] Decide on a sensible standard format for storing the parent model data and grids.
+- [ ] Automate saving of input "data" files; in particular data.exch2
+- [ ] Rewrite (much of) the code to handle manipulations on face 3.
+- [ ] Write a small routine that allows the user to specify the child grid by defining a lat-lon box, rather than requiring the user to specify indices in the parent model.
+- [ ] Write some routines that evaluate numerics-critical diagnostics of the open boundary conditions and initial condition (for example: heat, salt, and mass fluxes, horizontal divergences, vertical buoyancy gradients, initial CFL and diffusion conditions, ageostrophic velocities...)
+- [ ] Write routines that evaluate diagnostics of the bathymetry, like maximum slope, minimum depth, the fractional area of shallow regions, etc.
