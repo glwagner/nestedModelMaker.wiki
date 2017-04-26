@@ -7,5 +7,6 @@ First we'll outline the desired flow of the code, and then break the refactoring
 # Desired code-flow
 
 1. Preprocessing.
-    a. *Parse user specifications* For example, specifications of the child grid in Lat-Lon coordinates must be converted to grid indices.
-    b. Load parent model grids.
+    * **Parse user specifications.** For example, specifications of the child grid in Lat-Lon coordinates must be 
+    converted to grid indices.
+    * **Load parent grids.**
