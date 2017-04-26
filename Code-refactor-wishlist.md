@@ -22,6 +22,6 @@ First we'll outline the desired flow of the code, and then break the refactoring
 
 3. Inpaint NaNs and interpolate parent model data
     * Interpolate parent model to find the initial condition
-    * Interpolate vertical slices of the parent model over the duration of the intended child model run to find the open boundary conditions as function of time
+    * Interpolate vertical slices of the parent model over the duration of the intended child model run to find the open boundary conditions as function of time. This step must allow multiple interpolation methods depending on user-specification.
 
 4. Extract tidal velocities at open boundary
