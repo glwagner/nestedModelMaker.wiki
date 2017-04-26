@@ -10,3 +10,16 @@ First we'll outline the desired flow of the code, and then break the refactoring
     * **Parse user specifications.** For example, specifications of the child grid in Lat-Lon coordinates must be 
     converted to grid indices.
     * **Load parent grids.**
+    * *Optional:* check for existence and correctness of parent model data, input directories, bathymetry, etc.
+
+2. Generate child domain.
+    * Determine model domain indices from user-specified indices.
+    * Snap the child model domain to a supergrid to permit flexible tiling schemes for parallel runs.
+    * Cut or generate grid files for the child domain
+    * Load and modify the child domain bathymetry by filing in unwanted channels and unconnected ocean
+    * Determine the indices of open boundaries in the child domain.
+    * Save bathymetry and grid files to file
+
+3. Inpaint NaNs and interpolate parent model data
+    * Interpolate parent model to find the initial condition
+    * Interpolate vertical slices of the parent model over the duration of the intended child model run to find the open boundary conditions as function of time
