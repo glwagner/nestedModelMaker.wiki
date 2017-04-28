@@ -28,6 +28,6 @@ First we'll outline the desired flow of the code, and then break the refactoring
 
 # Things to do before the deep dive
 
-[ ] Write code to permit specification of boundaries in Lat/Lon.
-[ ] Put ASTE data into a standard NetCDF format that all parent models will have to fit into.
-[ ] Collect LLC horizontal grids and bathymetry files into a standard file structure.
+- [ ] Write code to permit specification of boundaries in Lat/Lon.
+- [ ] Put ASTE data into a standard NetCDF format that all parent models will have to fit into.
+- [ ] Collect LLC horizontal grids and bathymetry files into a standard file structure.
