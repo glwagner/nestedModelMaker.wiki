@@ -25,3 +25,9 @@ First we'll outline the desired flow of the code, and then break the refactoring
     * Interpolate vertical slices of the parent model over the duration of the intended child model run to find the open boundary conditions as function of time. This step must allow multiple interpolation methods depending on user-specification.
 
 4. Extract tidal velocities at open boundary
+
+# Things to do before the deep dive
+
+[ ] Write code to permit specification of boundaries in Lat/Lon.
+[ ] Put ASTE data into a standard NetCDF format that all parent models will have to fit into.
+[ ] Collect LLC horizontal grids and bathymetry files into a standard file structure.
